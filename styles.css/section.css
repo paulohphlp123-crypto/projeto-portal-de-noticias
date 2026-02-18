@@ -1,14 +1,15 @@
-section header {
-  border-top: 1 px solid var(--stroke-color);
+section header  {
+  
+  border-top: 1px solid var(--stroke-color);
   padding-block: 12px 24px;
   font: var(--text-span);
   
-  a {
+   a {
     justify-self: end;
     align-items: center;
     gap: 8px;
-    
-    span{ 
+  
+    span { 
       background-image: url(../assets/icons/ArrowRight-hover.png);
       width: 16px;
       height: 16px;
@@ -19,6 +20,7 @@ section header {
 
   }
 }
+
 #featured {
   img {
     height: 100%;
@@ -69,7 +71,7 @@ section header {
       position: absolute;
       top: 8px;
       left: 8px;
-      p{
+      p {
         margin-top: 8px;
         font-weight: 800;
       }
