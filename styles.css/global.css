@@ -4,9 +4,7 @@
   box-sizing: border-box;
 }
 :root {
-  max-width: 1280px;
-  padding-inline:32px;
-  margin-inline: auto;
+ 
   --brand-color-light:#60A5FA;
   --brand-color-dark: #1D4ED8;
   --bg-color:#0F172A;
@@ -41,11 +39,22 @@ img {
   max-width: 100%;
 }
  .container {
-  
+  max-width: 1280px;
+  padding-inline: 32px;
+  margin-inline: auto;
  }
 main{
+
   margin-top: 40px;
-  padding-bottom: 80px;
+  row-gap: 80px;
+  column-gap: 32px;
+  grid-template-columns: 70% 30%;
+
+  grid-template-areas: 
+  "featured featured"
+  "weekly weekly"
+  "ai aside";
+
 }
 .content-tag {
   display: inline-block;
